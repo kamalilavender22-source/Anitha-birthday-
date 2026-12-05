@@ -1,0 +1,288 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For My Bestie Anitha 💗</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: 'Segoe UI', sans-serif;
+    color: white;
+    background: linear-gradient(135deg,#170b35,#652c78,#d34b91);
+    overflow-x: hidden;
+    text-align: center;
+}
+
+.background {
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    background:
+    radial-gradient(circle at 20% 20%,#ff8fc7aa,transparent 35%),
+    radial-gradient(circle at 80% 80%,#8e83ffaa,transparent 35%);
+    animation: glow 7s infinite alternate;
+}
+
+@keyframes glow {
+    to { filter:hue-rotate(35deg); }
+}
+
+section {
+    min-height: 100vh;
+    padding: 70px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+h1 {
+    font-size: clamp(40px,9vw,85px);
+    text-shadow: 0 0 30px #ff9bd5;
+}
+
+h2 {
+    margin-bottom: 20px;
+    font-size: 35px;
+}
+
+p {
+    line-height: 1.8;
+}
+
+.glass {
+    width: min(90%,480px);
+    padding: 35px 25px;
+    border: 1px solid #ffffff55;
+    background: #ffffff18;
+    backdrop-filter: blur(18px);
+    border-radius: 28px;
+    box-shadow: 0 15px 50px #0004;
+    margin: 20px auto;
+}
+
+button {
+    padding: 14px 25px;
+    margin: 12px;
+    border: none;
+    border-radius: 30px;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    background: linear-gradient(90deg,#ff63ae,#9c6bff);
+    box-shadow: 0 5px 25px #ff63ae66;
+    transition: .3s;
+}
+
+button:hover {
+    transform: scale(1.1);
+}
+
+.heart {
+    position: fixed;
+    bottom: -30px;
+    pointer-events: none;
+    animation: float 7s linear forwards;
+}
+
+@keyframes float {
+    to {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+#letter, #surprise {
+    display: none;
+    animation: appear 1s;
+}
+
+@keyframes appear {
+    from {opacity:0;transform:translateY(30px);}
+    to {opacity:1;transform:translateY(0);}
+}
+
+.gift {
+    font-size: 100px;
+    cursor: pointer;
+    transition: .5s;
+}
+
+.gift:hover {
+    transform: rotate(15deg) scale(1.2);
+}
+
+#result {
+    font-size: 23px;
+    margin-top: 20px;
+    color: #ffd5ef;
+}
+
+footer {
+    padding: 30px;
+    color: #ffd7ed;
+}
+</style>
+</head>
+
+<body>
+
+<div class="background"></div>
+
+<section>
+    <div class="glass">
+        <p>✨ A LITTLE WEBSITE FOR SOMEONE SPECIAL ✨</p>
+        <br>
+        <h1>ANITHA 💗</h1>
+        <br>
+        <h2>My Forever Bestie!</h2>
+        <p>
+        Some people make life beautiful just by being in it.
+        You're one of those people! 🥹
+        </p>
+        <br>
+        <button onclick="document.getElementById('friendship').scrollIntoView({behavior:'smooth'})">
+        Start Our Story 💌
+        </button>
+    </div>
+</section>
+
+<section id="friendship">
+    <h2>Our Friendship 🌷</h2>
+    <div class="glass">
+        <h1>∞</h1>
+        <h2>Unlimited Memories</h2>
+        <p>
+        Unlimited talks, silly fights, crazy laughter,
+        secret stories and unforgettable moments.
+        No matter what happens, you're my favourite
+        human! 💕
+        </p>
+    </div>
+</section>
+
+<section>
+    <h2>🎁 A Gift For You</h2>
+    <div class="glass">
+        <p>Tap the gift to discover your surprise!</p>
+        <div class="gift" onclick="openGift()">🎁</div>
+        <div id="surprise">
+            <h2>Surprise Anitha!! 💗</h2>
+            <p>
+            You are not just my best friend.
+            You are my happy place, my madness
+            and my forever person! 🦋
+            </p>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2>💌 A Secret Letter</h2>
+    <div class="glass">
+        <p>There is something I want to tell you...</p>
+        <button onclick="openLetter()">Open My Letter 💗</button>
+
+        <div id="letter">
+            <br>
+            <p>
+            Dear Anitha,<br><br>
+            I don't know how to explain how special
+            you are to me. Thank you for every laugh,
+            every memory and every little moment.
+            <br><br>
+            Even on our worst days, I hope we never
+            stop choosing this friendship.
+            <br><br>
+            One best friend. A million memories.
+            Forever and always! 🥹💖
+            <br><br>
+            — Your Bestie ❤️
+            </p>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2>🎮 Bestie Quiz</h2>
+    <div class="glass">
+        <p><b>Who is the most special bestie?</b></p>
+        <button onclick="answer(1)">Anitha 💗</button>
+        <button onclick="answer(0)">Someone else 😂</button>
+        <div id="result"></div>
+    </div>
+</section>
+
+<section>
+    <div class="glass">
+        <h1>💖</h1>
+        <h2>One Last Thing...</h2>
+        <p>
+        Dear Anitha,<br>
+        The world has billions of people,
+        but I'm lucky to have YOU.
+        <br><br>
+        Stay crazy. Stay happy.
+        Stay my bestie forever! 🌍
+        </p>
+        <button onclick="celebrate()">Send You A Million Hearts 💕</button>
+    </div>
+</section>
+
+<footer>
+Made with endless love for Anitha 💗<br>
+A friendship that deserves its own universe ✨
+</footer>
+
+<script>
+function openGift() {
+    document.getElementById("surprise").style.display = "block";
+    hearts(30);
+}
+
+function openLetter() {
+    document.getElementById("letter").style.display = "block";
+    hearts(15);
+}
+
+function answer(correct) {
+    document.getElementById("result").innerHTML =
+    correct
+    ? "Correct!! Anitha is the BEST! 🥹💗"
+    : "Wrong answer! Try again 😂💕";
+    if(correct) hearts(20);
+}
+
+function hearts(amount) {
+    for(let i=0;i<amount;i++) {
+        let h=document.createElement("div");
+        h.className="heart";
+        h.innerHTML=["💗","💕","💖","✨","🦋"][Math.floor(Math.random()*5)];
+        h.style.left=Math.random()*100+"vw";
+        h.style.fontSize=(18+Math.random()*25)+"px";
+        h.style.animationDuration=(4+Math.random()*4)+"s";
+        document.body.appendChild(h);
+        setTimeout(()=>h.remove(),8000);
+    }
+}
+
+function celebrate() {
+    hearts(100);
+    alert("ANITHA!! YOU ARE LOVED SO MUCH! 💗🥹");
+}
+
+setInterval(()=>hearts(1),1200);
+</script>
+
+</body>
+</html>
